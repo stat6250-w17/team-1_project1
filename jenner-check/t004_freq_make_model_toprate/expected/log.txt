@@ -1,0 +1,23 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option TITLE changed to Research Question: What are the makes and models of aircraft that have the high accident or incident rate?.
+NOTE: Option TITLE2 changed to Rationale: want to know what make and model has bad safety record in general..
+NOTE: DATA AviationAccidentDatabase
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote AviationAccidentDatabase (15 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset make_model_highrate_temp has 10 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=make_model_highrate_temp
+
+NOTE: Read 10 rows from make_model_highrate_temp.
+NOTE: Wrote make_model_highrate_temp (10 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=make_model_highrate_temp
+
+NOTE: PROC PRINT completed: 10 observations printed, 4 variables

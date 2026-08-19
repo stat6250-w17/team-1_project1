@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_freq_fatality_by_damage",
+  "source_file": "STAT6250-01_w17-team-1_project1_data_analysis_by_MG.sas",
+  "source_blob_sha": "834f83e4142dcee3d84a398fd06cb196c1c39718",
+  "source_commit": "00c1d6d7d5caf735b79fdbfe46bdd10b2622c626",
+  "notes": "MG's first two research questions: Injury_Severity by Amateur_Built, and Injury_Severity by Aircraft_Damage (norow/nocol), both formatted through the $Fatality_bins custom format defined in data_preparation.sas. 12-row inline sample built from the repo's own Injury_Severity/Aircraft_Damage/Amateur_Built category values (Fatal(n), Non-Fatal, Substantial, Destroyed, Minor)."
+}

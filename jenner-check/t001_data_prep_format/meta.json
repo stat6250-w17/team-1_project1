@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_prep_format",
+  "source_file": "STAT6250-01_w17-team-1_project1_data_preparation.sas",
+  "source_blob_sha": "f4b23cfce73bfdfb80f377e6ef85d04650dbc8f2",
+  "source_commit": "00c1d6d7d5caf735b79fdbfe46bdd10b2622c626",
+  "notes": "Shared data-prep script all three analysis scripts %include. Builds the $Fatality_bins format, uppercases all character vars via an array loop, and retains/keeps the analytic AviationAccidentDatabase columns. Original PROC HTTP load of the NTSB Aviation Accident Database (now-dead filebin.ca mirror) replaced with a 10-row inline DATALINES sample using the same column names and real category values (e.g. Fatal(4), Non-Fatal, Substantial, VMC) drawn from the repo's own AviationAccidentDatabase.csv."
+}

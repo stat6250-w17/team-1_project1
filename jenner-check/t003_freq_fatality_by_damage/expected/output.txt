@@ -1,0 +1,46 @@
+Research Question:What proportion of accidents from amateur builtaircraft resulted in a fatality and how does it compare to non amateurbuilt aircraft?
+Rationale: This will help identify if amateur built aircraft needadditional safe guards or regulations in an attempt to reduce fatalities.
+
+                                                   The FREQ Procedure
+
+Table of Injury_Severity by Amateur_Built
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+Injury_Severity |        NO |       YES |      Total
+----------------+-----------+-----------+-----------
+FATAL           |         4 |         1 |          5
+                |     33.33 |      8.33 |      41.67
+                |     80.00 |     20.00 |     100.00
+                |     44.44 |     33.33 |      41.67
+----------------+-----------+-----------+-----------
+NON-FATAL       |         5 |         2 |          7
+                |     41.67 |     16.67 |      58.33
+                |     71.43 |     28.57 |     100.00
+                |     55.56 |     66.67 |      58.33
+----------------+-----------+-----------+-----------
+Total           |         9 |         3 |         12
+
+     Research Question: What is the porportion of fatal and non-fatalinjury severity depending on aircraft damage?
+Rationale: To better understand the likelihood of survival or injurybased on the amount of damage that is inflicted on the aircraft.
+
+                                                   The FREQ Procedure
+
+Table of Injury_Severity by Aircraft_Damage
+
+Frequency
+Percent
+
+Injury_Severity |  DESTROYED |      MINOR |SUBSTANTIAL |       Total
+----------------+------------+------------+------------+------------
+FATAL           |          3 |          0 |          2 |           5
+                |      25.00 |       0.00 |      16.67 |       41.67
+----------------+------------+------------+------------+------------
+NON-FATAL       |          1 |          1 |          5 |           7
+                |       8.33 |       8.33 |      41.67 |       58.33
+----------------+------------+------------+------------+------------
+Total           |          4 |          1 |          7 |          12
+

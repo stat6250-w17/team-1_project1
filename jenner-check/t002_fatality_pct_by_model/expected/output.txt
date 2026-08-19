@@ -1,0 +1,22 @@
+             Research Question: Which plane models have the least number offatalities when in an Accident.
+           Rationale: This would help identify the safest type of plane to ridein for survivability purposes.
+
+             Research Question: Which plane models have the least number offatalities when in an Accident.
+           Rationale: This would help identify the safest type of plane to ridein for survivability purposes.
+
+             Research Question: Which plane models have the least number offatalities when in an Accident.
+           Rationale: This would help identify the safest type of plane to ridein for survivability purposes.
+
+
+  Obs  Model  fatality_percentage
+-----  -----  -------------------
+    1  150                      0
+    2  172                      0
+    3  RV8A                     0
+    4  V-24L                    0
+    5  PA22         33.3333333333
+    6  182          57.1428571429
+    7  35                     100
+    8  58                     100
+    9  PA18                   100
+
