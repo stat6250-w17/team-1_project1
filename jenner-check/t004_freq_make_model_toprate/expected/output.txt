@@ -1,0 +1,19 @@
+       Research Question: What are the makes and models of aircraft that have the high accident or incident rate?
+                     Rationale: want to know what make and model has bad safety record in general.
+
+
+  Make  Model  COUNT   PERCENT
+------  -----  -----  --------
+CESSNA  172        4   26.6667
+CESSNA  182        2   13.3333
+PIPER   PA18       2   13.3333
+CESSNA  150        1    6.6667
+PIPER   PA22       1    6.6667
+PIPER   PA28       1    6.6667
+BEECH   35         1    6.6667
+BEECH   58         1    6.6667
+MEAD    RV8A       1    6.6667
+SOFTEX  V-24L      1    6.6667
+                      ========  
+                      100.00000000019999  
+

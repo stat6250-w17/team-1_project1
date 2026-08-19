@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_freq_make_model_toprate",
+  "source_file": "STAT6250-01_w17-team-1_project1_data_analysis_by_WF.sas",
+  "source_blob_sha": "ec33b0566996287eb5bb9855b0bdae8719b41fe8",
+  "source_commit": "00c1d6d7d5caf735b79fdbfe46bdd10b2622c626",
+  "notes": "WF's first research question: top aircraft Make/Model combinations by accident count. PROC FREQ (noprint, out=) on Make*Model, PROC SORT descending by Count, PROC PRINT with VAR/SUM statement. 15-row inline sample of Make/Model pairs drawn from real values in the repo's CSV (Cessna 172/182/150, Piper PA18/PA22/PA28, Beech 35/58, etc.)."
+}

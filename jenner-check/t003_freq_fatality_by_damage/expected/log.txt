@@ -1,0 +1,21 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $Fatality_bins defined (2 ranges).
+NOTE: DATA AviationAccidentDatabase
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote AviationAccidentDatabase (12 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question:What proportion of accidents from amateur builtaircraft resulted in a fatality and how does it compare to non amateurbuilt aircraft?.
+NOTE: Option TITLE2 changed to Rationale: This will help identify if amateur built aircraft needadditional safe guards or regulations in an attempt to reduce fatalities..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Research Question: What is the porportion of fatal and non-fatalinjury severity depending on aircraft damage?.
+NOTE: Option TITLE2 changed to Rationale: To better understand the likelihood of survival or injurybased on the amount of damage that is inflicted on the aircraft..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_fatality_pct_by_model",
+  "source_file": "STAT6250-01_w17-team-1_project1_data_analysis_by_MD.sas",
+  "source_blob_sha": "2effe1382572d5e4d8b9a053d4e88c082ae4a34e",
+  "source_commit": "00c1d6d7d5caf735b79fdbfe46bdd10b2622c626",
+  "notes": "First research question in MD's analysis file: which plane Model has the lowest fatality rate. PROC SORT by Model, then two PROC SQL steps computing per-model fatality percentage from summed injury columns, then PROC PRINT. Network-loaded AviationAccidentDatabase replaced with a 12-row inline sample of Model + the four injury-count columns, values drawn from the repo's real CSV rows."
+}
